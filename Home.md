@@ -1,12 +1,5 @@
-Synthea can be configured to export data as CSV into `./output/csv`.
-
-To export CSV, edit `./src/main/resources/synthea.properties` and change this setting:
-
-```properties
-exporter.csv.export = true
-```
-
-After running Synthea, the CSV exporter will create these files:
+Note this is adapted from the original Synthea data dictionary: https://github.com/synthetichealth/synthea/wiki/CSV-File-Data-Dictionary#imaging-studies
+My version is different in that it replaces SNOMED codes with non-licensed, synthetic codes to avoid licensing issues with SNOMED International.
 
 | File | Description |
 |------|-------------|
