@@ -93,7 +93,7 @@ Data Dictionary information for each CSV table follows below.
 | | Date | iso8601 UTC Date (`yyyy-MM-dd'T'HH:mm'Z'`) | `true` | The date the immunization was administered. |
 | :old_key: | Patient | String | `true` | Foreign key to the Patient. |
 | :old_key: | Encounter | String | `true` | Foreign key to the Encounter where the immunization was administered. 
-| | Code | String | `true` | Immunization code |
+| | Code | Integer | `true` | Immunization code |
 | | Description | String | `true` | Description of the immunization. |
 
 # Medications
