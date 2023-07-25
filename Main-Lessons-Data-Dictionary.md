@@ -54,9 +54,9 @@ Data Dictionary information for each CSV table follows below.
 |-|-------------|-----------|-----------|-------------|
 | | Start | Date (`YYYY-MM-DD`) | `true` | The date the condition was diagnosed. |
 | | Stop | Date (`YYYY-MM-DD`) | `false` | The date the condition resolved, if applicable. |
-| :old_key: | Patient | UUID | `true` | Foreign key to the Patient. |
-| :old_key: | Encounter | UUID | `true` | Foreign key to the Encounter when the condition was diagnosed. |
-| | Code | String | `true` | Diagnosis code from SNOMED-CT |
+| :old_key: | Patient | String | `true` | Foreign key to the Patient. |
+| :old_key: | Encounter | String | `true` | Foreign key to the Encounter when the condition was diagnosed. |
+| | Code | String | `true` | Diagnosis code from ICD9 |
 | | Description | String | `true` | Description of the condition. |
 
 # Devices
