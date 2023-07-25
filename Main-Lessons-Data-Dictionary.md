@@ -115,8 +115,8 @@ Data Dictionary information for each CSV table follows below.
 | | Column Name | Data Type | Required? | Description |
 |-|-------------|-----------|-----------|-------------|
 | | Date | iso8601 UTC Date (`yyyy-MM-dd'T'HH:mm'Z'`) | `true` | The date and time the observation was performed. |
-| :old_key: | Patient | UUID | `true` | Foreign key to the Patient. |
-| :old_key: | Encounter | UUID | `true` | Foreign key to the Encounter where the observation was performed. |
+| :old_key: | Patient | String | `true` | Foreign key to the Patient. |
+| :old_key: | Encounter | String | `true` | Foreign key to the Encounter where the observation was performed. |
 | | Category | String | `false` | Observation category. |
 | | Code | String | `true` | Observation or Lab code from LOINC |
 | | Description | String | `true` | Description of the observation or lab. |
