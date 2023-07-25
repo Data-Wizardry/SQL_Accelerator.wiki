@@ -1,5 +1,5 @@
 Note this is adapted from the original Synthea data dictionary: https://github.com/synthetichealth/synthea/wiki/CSV-File-Data-Dictionary#imaging-studies
-My version is different in that it replaces SNOMED codes with non-licensed, synthetic codes to avoid licensing issues with SNOMED International.
+My version is different in that it replaces SNOMED codes with non-proprietary, synthetic codes to avoid licensing issues with SNOMED International.
 
 | File | Description |
 |------|-------------|
