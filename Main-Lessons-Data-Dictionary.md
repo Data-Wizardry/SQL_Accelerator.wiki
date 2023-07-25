@@ -38,10 +38,8 @@ Data Dictionary information for each CSV table follows below.
 | | Type | String | `false` | Identify entry as an `allergy` or `intolerance`. |
 | | Category | String | `false` | Identify the category as `drug`, `medication`, `food`, or `environment`. |
 | | Reaction1 | String | `false` | Optional ICD9 code of the patients reaction. |
-| | Description1 | String | `false` | Optional description of the `Reaction1` SNOMED code. |
 | | Severity1 | String | `false` | Severity of the reaction: `MILD`, `MODERATE`, or `SEVERE`. |
 | | Reaction2 | String | `false` | Optional ICD9 code of the patients second reaction. |
-| | Description2 | String | `false` | Optional description of the `Reaction2` SNOMED code. |
 | | Severity2 | String | `false` | Severity of the second reaction: `MILD`, `MODERATE`, or `SEVERE`. |
 
 # CarePlans
