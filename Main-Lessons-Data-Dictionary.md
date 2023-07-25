@@ -82,9 +82,9 @@ Data Dictionary information for each CSV table follows below.
 | | EncounterClass | String | `true` | The class of the encounter, such as `ambulatory`, `emergency`, `inpatient`, `wellness`, or `urgentcare` |
 | | Code | String | `true` | Encounter code |
 | | Description | String | `true` | Description of the type of encounter. |
-| | Base_Encounter_Cost | Numeric | `true` | The base cost of the encounter, **not** including any line item costs related to medications, immunizations, procedures, or other services. |
-| | Total_Claim_Cost | Numeric | `true` | The total cost of the encounter, including all line items. |
-| | Payer_Coverage | Numeric | `true` | The amount of cost covered by the Payer. |
+| | Base_Encounter_Cost | Float | `true` | The base cost of the encounter, **not** including any line item costs related to medications, immunizations, procedures, or other services. |
+| | Total_Claim_Cost | Float | `true` | The total cost of the encounter, including all line items. |
+| | Payer_Coverage | Float | `true` | The amount of cost covered by the Payer. |
 | | ReasonCode | String | `false` | Diagnosis code from ICD9, **only if** this encounter targeted a specific condition. |
 
 # Immunizations
