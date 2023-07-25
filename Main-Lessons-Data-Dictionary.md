@@ -142,7 +142,7 @@ Data Dictionary information for each CSV table follows below.
 # Patients
 | | Column Name | Data Type | Required? | Description |
 |-|-------------|-----------|-----------|-------------|
-| :key: | Id | UUID | `true` | Primary Key. Unique Identifier of the patient. |
+| :key: | Id | String | `true` | Primary Key. Unique Identifier of the patient. |
 | | BirthDate | Date (`YYYY-MM-DD`) | `true` | The date the patient was born. |
 | | DeathDate | Date (`YYYY-MM-DD`) | `false` | The date the patient died. |
 | | SSN | String | `true` | Patient Social Security identifier. |
@@ -162,12 +162,13 @@ Data Dictionary information for each CSV table follows below.
 | | City | String | `true` | Patient's address city. |
 | | State | String | `true` | Patient's address state. |
 | | County | String | `false` | Patient's address county. |
-| | Zip | String | `false` | Patient's zip code. |
-| | Lat | Numeric | `false` | Latitude of Patient's address. |
-| | Lon | Numeric | `false` | Longitude of Patient's address. |
-| | Healthcare_Expenses | Numeric | `true` | The total lifetime cost of healthcare to the patient (i.e. what the patient paid). |
-| | Healthcare_Coverage | Numeric | `true` | The total lifetime cost of healthcare services that were covered by Payers (i.e. what the insurance company paid). |
-| | Income | Numeric | `true` | Annual income for the Patient |
+| | FIPS | Integer | `false` | Patient's Census FIPS code. |
+| | Zip | Integer | `false` | Patient's zip code. |
+| | Lat | Float | `false` | Latitude of Patient's address. |
+| | Lon | Float | `false` | Longitude of Patient's address. |
+| | Healthcare_Expenses | Float | `true` | The total lifetime cost of healthcare to the patient (i.e. what the patient paid). |
+| | Healthcare_Coverage | Float | `true` | The total lifetime cost of healthcare services that were covered by Payers (i.e. what the insurance company paid). |
+| | MRN | Integer | `true` | Patient's Medical Record Number |
 
 # Payer Transitions
 | | Column Name | Data Type | Required? | Description |
