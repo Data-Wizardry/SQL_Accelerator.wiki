@@ -64,11 +64,10 @@ Data Dictionary information for each CSV table follows below.
 |-|-------------|-----------|-----------|-------------|
 | | Start | iso8601 UTC Date (`yyyy-MM-dd'T'HH:mm'Z'`) | `true` | The date and time the device was associated to the patient. |
 | | Stop | iso8601 UTC Date (`yyyy-MM-dd'T'HH:mm'Z'`) | `false` | The date and time the device was removed, if applicable. |
-| :old_key: | Patient | UUID | `true` | Foreign key to the Patient. |
-| :old_key: | Encounter | UUID | `true` | Foreign key to the Encounter when the device was associated. |
-| | Code | String | `true` | Type of device, from SNOMED-CT |
+| :old_key: | Patient | String | `true` | Foreign key to the Patient. |
+| :old_key: | Encounter | String | `true` | Foreign key to the Encounter when the device was associated. |
+| | Code | String | `true` | Device code |
 | | Description | String | `true` | Description of the device. |
-| | UDI | String | `true` | [Unique Device Identifier](https://www.fda.gov/medical-devices/unique-device-identification-system-udi-system/udi-basics) for the device. |
 
 # Encounters
 | | Column Name | Data Type | Required? | Description |
