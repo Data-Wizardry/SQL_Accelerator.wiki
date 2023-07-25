@@ -41,11 +41,11 @@ Data Dictionary information for each CSV table follows below.
 # CarePlans
 | | Column Name | Data Type | Required? | Description |
 |-|-------------|-----------|-----------|-------------|
-| :key: | Id | UUID | `true` | Primary Key. Unique Identifier of the care plan. |
+| :key: | Id | String | `true` | Primary Key. Unique Identifier of the care plan. |
 | | Start | Date (`YYYY-MM-DD`) | `true` | The date the care plan was initiated. |
 | | Stop | Date (`YYYY-MM-DD`) | `false` | The date the care plan ended, if applicable. |
-| :old_key: | Patient | UUID | `true` | Foreign key to the Patient. |
-| :old_key: | Encounter | UUID | `true` | Foreign key to the Encounter when the care plan was initiated. |
+| :old_key: | Patient | String | `true` | Foreign key to the Patient. |
+| :old_key: | Encounter | String | `true` | Foreign key to the Encounter when the care plan was initiated. |
 | | Code | String | `true` | Care plan code |
 | | Description | String | `true` | Description of the care plan. |
 
