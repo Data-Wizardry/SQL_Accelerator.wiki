@@ -173,13 +173,13 @@ Data Dictionary information for each CSV table follows below.
 # Payer Transitions
 | | Column Name | Data Type | Required? | Description |
 |-|-------------|-----------|-----------|-------------|
-| :old_key: | Patient | UUID | `true` | Foreign key to the Patient. |
-| | Member ID | UUID | `false` | Member ID for the Insurance Plan. |
-| | Start_Year | Date (`YYYY`) | `true` | The year the coverage started (inclusive). |
-| | End_Year | Date (`YYYY`) | `true` | The year the coverage ended (inclusive). |
-| :old_key: | Payer | UUID | `true` | Foreign key to the Payer. |
-| :old_key: | Secondary Payer | UUID | `false` | Foreign key to the Secondary Payer. |
-| | Ownership | String | `false` | The owner of the insurance policy. Legal values: `Guardian`, `Self`, `Spouse`. |
+| :old_key: | Patient | String | `true` | Foreign key to the Patient. |
+| | Member ID | String | `false` | Member ID for the Insurance Plan. |
+| | Start_Date | Date and Time (`yyyy-MM-dd'T'HH:mm'Z'`) | `true` | The year the coverage started (inclusive). |
+| | End_Date | Date and Time (`yyyy-MM-dd'T'HH:mm'Z'`) | `true` | The year the coverage ended (inclusive). |
+| :old_key: | Payer | String | `true` | Foreign key to the Payer. |
+| :old_key: | Secondary Payer | String | `false` | Foreign key to the Secondary Payer. |
+| | Plan Ownership | String | `false` | The owner of the insurance policy. Legal values: `Guardian`, `Self`, `Spouse`. |
 | | Owner Name | String | `false` | The name of the insurance policy owner. |
 
 # Payers
