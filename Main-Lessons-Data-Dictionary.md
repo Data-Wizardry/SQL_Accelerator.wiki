@@ -224,7 +224,7 @@ Data Dictionary information for each CSV table follows below.
 # Providers
 | | Column Name | Data Type | Required? | Description |
 |-|-------------|-----------|-----------|-------------|
-| :key: | Id | UUID | `true` | Primary key of the Provider/Clinician. |
+| :key: | Id | String | `true` | Primary key of the Provider/Clinician. |
 | :old_key: | Organization | UUID | `true` | Foreign key to the Organization that employees this provider. |
 | | Name | String | `true` | First and last name of the Provider. |
 | | Gender | String | `true` | Gender. `M` is male, `F` is female. |
@@ -232,10 +232,11 @@ Data Dictionary information for each CSV table follows below.
 | | Address | String | `true` | Provider's street address without commas or newlines. |
 | | City | String | `true` | Street address city. |
 | | State | String | `false` | Street address state abbreviation. |
-| | Zip | String | `false` | Street address zip or postal code. |
-| | Lat | Numeric | `false` | Latitude of Provider's address. |
-| | Lon | Numeric | `false` | Longitude of Provider's address. |
-| | Utilization | Numeric | `true` | The number of Encounter's performed by this provider. |
+| | Zip | Integer | `false` | Street address zip or postal code. |
+| | Lat | Float | `false` | Latitude of Provider's address. |
+| | Lon | Float | `false` | Longitude of Provider's address. |
+| | Encounters | Integer | `true` | The number of encounters performed by this provider. |
+| | Procedures | Integer | `true` | The number of procedures performed by this provider. |
 
 # Supplies
 | | Column Name | Data Type | Required? | Description |
