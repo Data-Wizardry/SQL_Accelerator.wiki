@@ -241,8 +241,9 @@ Data Dictionary information for each CSV table follows below.
 | | Column Name | Data Type | Required? | Description |
 |-|-------------|-----------|-----------|-------------|
 | | Date | Date (`YYYY-MM-DD`) | `true` | The date the supplies were used. |
-| :old_key: | Patient | UUID | `true` | Foreign key to the Patient. |
-| :old_key: | Encounter | UUID | `true` | Foreign key to the Encounter when the supplies were used. |
-| | Code | String | `true` | Code for the type of supply used, from SNOMED-CT |
+| :old_key: | Patient | String | `true` | Foreign key to the Patient. |
+| :old_key: | Encounter | String | `true` | Foreign key to the Encounter when the supplies were used. |
+| | Quantity | Integer | `true` | Quantity of supply used. |
 | | Description | String | `true` | Description of supply used. |
-| | Quantity | Numeric | `true` | Quantity of supply used. |
+| | Code | String | `true` | Code for the type of supply used,|
+
