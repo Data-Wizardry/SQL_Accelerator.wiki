@@ -46,10 +46,8 @@ Data Dictionary information for each CSV table follows below.
 | | Stop | Date (`YYYY-MM-DD`) | `false` | The date the care plan ended, if applicable. |
 | :old_key: | Patient | UUID | `true` | Foreign key to the Patient. |
 | :old_key: | Encounter | UUID | `true` | Foreign key to the Encounter when the care plan was initiated. |
-| | Code | String | `true` | Code from SNOMED-CT |
+| | Code | String | `true` | Care plan code |
 | | Description | String | `true` | Description of the care plan. |
-| | ReasonCode | String | `true` | Diagnosis code from SNOMED-CT that this care plan addresses. |
-| | ReasonDescription | String | `true` | Description of the reason code. |
 
 # Conditions
 | | Column Name | Data Type | Required? | Description |
