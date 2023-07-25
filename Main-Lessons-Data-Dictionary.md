@@ -5,12 +5,9 @@ My version is different in that it replaces SNOMED codes with non-licensed, synt
 |------|-------------|
 | [`allergies.csv`](#allergies) | Patient allergy data. |
 | [`careplans.csv`](#careplans) | Patient care plan data, including goals. |
-| [`claims.csv`](#claims) | Patient claim data. |
-| [`claims_transactions.csv`](#claims-transactions) | Transactions per line item per claim. |
 | [`conditions.csv`](#conditions) | Patient conditions or diagnoses. |
 | [`devices.csv`](#devices) | Patient-affixed permanent and semi-permanent devices. |
 | [`encounters.csv`](#encounters) | Patient encounter data. |
-| [`imaging_studies.csv`](#imaging-studies) | Patient imaging metadata. |
 | [`immunizations.csv`](#immunizations) | Patient immunization data. |
 | [`medications.csv`](#medications) | Patient medication data. |
 | [`observations.csv`](#observations) | Patient observations including vital signs and lab reports. |
