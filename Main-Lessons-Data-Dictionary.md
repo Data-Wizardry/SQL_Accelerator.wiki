@@ -91,11 +91,10 @@ Data Dictionary information for each CSV table follows below.
 | | Column Name | Data Type | Required? | Description |
 |-|-------------|-----------|-----------|-------------|
 | | Date | iso8601 UTC Date (`yyyy-MM-dd'T'HH:mm'Z'`) | `true` | The date the immunization was administered. |
-| :old_key: | Patient | UUID | `true` | Foreign key to the Patient. |
-| :old_key: | Encounter | UUID | `true` | Foreign key to the Encounter where the immunization was administered. 
-| | Code | String | `true` | Immunization code from CVX. |
+| :old_key: | Patient | String | `true` | Foreign key to the Patient. |
+| :old_key: | Encounter | String | `true` | Foreign key to the Encounter where the immunization was administered. 
+| | Code | String | `true` | Immunization code |
 | | Description | String | `true` | Description of the immunization. |
-| | Cost | Numeric | `true` | The line item cost of the immunization. |
 
 # Medications
 | | Column Name | Data Type | Required? | Description |
