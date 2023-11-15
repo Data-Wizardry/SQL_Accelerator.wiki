@@ -85,7 +85,7 @@ Data Dictionary information for each CSV table follows below.
 | | Base_Encounter_Cost | Float | `true` | The base cost of the encounter, **not** including any line item costs related to medications, immunizations, procedures, or other services. |
 | | Total_Claim_Cost | Float | `true` | The total cost of the encounter, including all line items. |
 | | Payer_Coverage | Float | `true` | The amount of cost covered by the Payer. |
-| | ReasonCode | String | `false` | Diagnosis code from ICD9, **only if** this encounter targeted a specific condition. |
+| | ReasonCode | String | `false` | Diagnosis code from ICD9 that the encounter addressed. |
 
 # Immunizations
 | | Column Name | Data Type | Required? | Description |
